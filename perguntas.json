@@ -1,0 +1,216 @@
+[
+ {
+  "q": "Que tipo de sinal mostra a figura, que varia de forma contínua ao longo do tempo?",
+  "o": [
+   "Analógico",
+   "Digital",
+   "Multiplexado",
+   "Atenuado"
+  ],
+  "f": "analog",
+  "w": "Um sinal analógico pode tomar qualquer valor dentro de um intervalo e varia de forma contínua. Um sinal digital só tem valores discretos, por exemplo dois níveis."
+ },
+ {
+  "q": "Na figura, a portadora muda entre dois níveis conforme os bits. Que parâmetro da portadora se altera?",
+  "o": [
+   "Amplitude",
+   "Frequência",
+   "Fase",
+   "Largura de banda"
+  ],
+  "f": "ask",
+  "w": "Isto é ASK (Amplitude Shift Keying): a amplitude da portadora varia entre dois valores e a frequência e a fase ficam constantes."
+ },
+ {
+  "q": "Que técnica de modulação digital mostra a figura?",
+  "o": [
+   "FSK",
+   "ASK",
+   "PSK",
+   "FDM"
+  ],
+  "f": "fsk",
+  "w": "Em FSK (Frequency Shift Keying) a amplitude é constante e a frequência da portadora muda consoante o bit. FDM não é modulação, é multiplexação."
+ },
+ {
+  "q": "Na modulação PSK, que parâmetro da portadora varia para representar os bits?",
+  "o": [
+   "Fase",
+   "Amplitude",
+   "Frequência",
+   "Largura de banda"
+  ],
+  "w": "PSK (Phase Shift Keying) altera a fase da portadora, por exemplo com um desvio de 180° entre o bit 0 e o bit 1."
+ },
+ {
+  "q": "Compara o sinal à saída do emissor com o sinal no recetor. Que perturbação ocorreu?",
+  "o": [
+   "Atenuação",
+   "Distorção",
+   "Ruído",
+   "Modulação"
+  ],
+  "f": "att",
+  "w": "A onda manteve a forma mas ficou com menor amplitude. Esta perda de potência durante a propagação chama-se atenuação e mede-se em dB."
+ },
+ {
+  "q": "A forma da onda mudou ao longo do canal. Que perturbação é esta?",
+  "o": [
+   "Distorção",
+   "Atenuação",
+   "Modulação",
+   "Codificação"
+  ],
+  "f": "dist",
+  "w": "Na distorção, o sinal chega com a forma alterada porque o canal não trata todas as frequências da mesma maneira. Na atenuação a forma mantém-se e só a amplitude diminui."
+ },
+ {
+  "q": "Que perturbação soma ao sinal original pequenas variações aleatórias e indesejadas?",
+  "o": [
+   "Ruído",
+   "Atenuação",
+   "Multiplexação",
+   "Largura de banda"
+  ],
+  "f": "noise",
+  "w": "O ruído (térmico, interferência eletromagnética, diafonia) soma-se ao sinal e dificulta ao recetor distinguir os níveis."
+ },
+ {
+  "q": "Dois equipamentos ligados, mas só A pode enviar e B só pode receber. Que modo de transmissão é?",
+  "o": [
+   "Simplex",
+   "Half-duplex",
+   "Full-duplex",
+   "Multiplex"
+  ],
+  "f": "simplex",
+  "w": "Simplex é a comunicação num único sentido, como a rádio FM ou a televisão por antena."
+ },
+ {
+  "q": "A e B podem enviar nos dois sentidos, mas à vez, nunca ao mesmo tempo. Que modo é?",
+  "o": [
+   "Half-duplex",
+   "Simplex",
+   "Full-duplex",
+   "Multiplex"
+  ],
+  "f": "half",
+  "w": "Em half-duplex os dois sentidos existem, mas não em simultâneo. Um exemplo é o walkie-talkie."
+ },
+ {
+  "q": "A e B transmitem em sentidos opostos no mesmo instante. Que modo de transmissão é?",
+  "o": [
+   "Full-duplex",
+   "Half-duplex",
+   "Simplex",
+   "Multiplex"
+  ],
+  "f": "full",
+  "w": "Em full-duplex a comunicação é bidirecional e simultânea, como numa chamada telefónica ou numa ligação Ethernet com par de fios separado para cada sentido."
+ },
+ {
+  "q": "Três fontes partilham o mesmo canal, cada uma durante o seu intervalo de tempo. Que técnica é?",
+  "o": [
+   "TDM",
+   "FDM",
+   "ASK",
+   "PSK"
+  ],
+  "f": "tdm",
+  "w": "Na multiplexação por divisão de tempo (TDM) as fontes alternam no canal, cada uma no seu intervalo."
+ },
+ {
+  "q": "Três sinais partilham o canal, cada um numa faixa de frequências diferente. Que técnica é?",
+  "o": [
+   "FDM",
+   "TDM",
+   "NRZ",
+   "Manchester"
+  ],
+  "f": "fdm",
+  "w": "Na multiplexação por divisão de frequência (FDM) cada sinal ocupa a sua faixa de frequências durante todo o tempo."
+ },
+ {
+  "q": "Em que unidade se mede a taxa de transferência (débito binário) de um canal?",
+  "o": [
+   "bit/s",
+   "Hz",
+   "dB",
+   "V"
+  ],
+  "w": "A taxa de transferência mede-se em bit/s. Hz é a unidade da frequência e da largura de banda, dB mede ganhos e atenuações."
+ },
+ {
+  "q": "Como se chama a gama de frequências que um canal consegue transmitir, medida em Hz?",
+  "o": [
+   "Largura de banda",
+   "Taxa de transferência",
+   "Atenuação",
+   "Trama"
+  ],
+  "w": "A largura de banda é a diferença entre a frequência máxima e a mínima que o canal deixa passar. Em geral, mais largura de banda permite maior taxa de transferência."
+ },
+ {
+  "q": "Que nome tem a unidade de dados que leva cabeçalho, dados e terminação, como mostra a figura?",
+  "o": [
+   "Trama",
+   "Bit",
+   "Portadora",
+   "Canal"
+  ],
+  "f": "trama",
+  "w": "A trama (frame) agrupa os dados com um cabeçalho (endereços, controlo) e uma terminação que permite detetar erros, por exemplo o FCS."
+ },
+ {
+  "q": "Na transmissão em que os bits seguem um a um pelo mesmo condutor, como se chama este tipo?",
+  "o": [
+   "Série",
+   "Paralela",
+   "Simplex",
+   "Analógica"
+  ],
+  "w": "Na transmissão em série os bits seguem um após outro num só caminho. Na paralela, vários bits seguem ao mesmo tempo em condutores diferentes."
+ },
+ {
+  "q": "Que tipo de transmissão usa bits de início (start) e de paragem (stop) para delimitar cada carácter?",
+  "o": [
+   "Assíncrona",
+   "Síncrona",
+   "Paralela",
+   "Full-duplex"
+  ],
+  "w": "Na transmissão assíncrona cada carácter vem enquadrado por start e stop e não é preciso relógio comum. Na síncrona, emissor e recetor partilham a temporização."
+ },
+ {
+  "q": "Que codificação mostra a figura: nível alto para o bit 1, nível baixo para o bit 0 e nenhuma transição a meio do bit?",
+  "o": [
+   "NRZ",
+   "Manchester",
+   "ASK",
+   "TDM"
+  ],
+  "f": "nrz",
+  "w": "No NRZ (Non Return to Zero) o nível mantém-se durante todo o bit. Uma sequência longa de bits iguais não tem transições, o que dificulta a sincronização."
+ },
+ {
+  "q": "Que codificação mostra a figura, com uma transição no meio de cada bit?",
+  "o": [
+   "Manchester",
+   "NRZ",
+   "FDM",
+   "PSK"
+  ],
+  "f": "man",
+  "w": "Na codificação Manchester há sempre uma transição a meio do bit. O recetor aproveita-a para se sincronizar, mas o sinal precisa de mais largura de banda."
+ },
+ {
+  "q": "Na fibra ótica, sob que forma viajam os sinais?",
+  "o": [
+   "Luz",
+   "Corrente elétrica",
+   "Ondas de rádio",
+   "Ondas sonoras"
+  ],
+  "w": "A fibra ótica é um meio guiado que transporta impulsos de luz. Por isso não sofre interferência eletromagnética como os cabos de cobre."
+ }
+]
